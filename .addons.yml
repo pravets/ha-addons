@@ -1,0 +1,6 @@
+channel: stable
+addons:
+  bitwarden:
+    repository: pravets/app-vaultwarden
+    target: vaultwarden
+    image: ghcr.io/pravets/vaultwarden-{arch}

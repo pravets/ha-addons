@@ -1,9 +1,10 @@
 ---
 name: Vaultwarden
-version: dev
+version: 1.37.1
 slug: bitwarden
 description: Open source password management solution
 url: https://github.com/pravets/ha-addons
+image: ghcr.io/pravets/vaultwarden-{arch}
 webui: "[PROTO:ssl]://[HOST]:[PORT:7277]"
 init: false
 arch:
